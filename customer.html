@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Toko Bunga | Make U Dream</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2>🌸 Make U Dream</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#produk">Produk</a></li>
+    <li><a href="#promo">Promo</a></li>
+    <li><a href="#testimoni">Testimoni</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Selamat Datang di<br><span>Toko Bunga Kami</span></h1>
+    <p>Buket cantik & segar untuk momen spesial Anda</p>
+    <button onclick="scrollToProduk()">Mulai Belanja</button>
+  </div>
+</section>
+
+<!-- PRODUK UNGGULAN -->
+<section class="produk" id="produk">
+  <h2>Produk Unggulan</h2>
+
+  <div class="produk-grid">
+    <div class="card">
+      <img src="https://i.imgur.com/r8GQp3p.jpg">
+      <h3>Buket Mawar Merah</h3>
+      <p>Rp 150.000</p>
+      <button onclick="beliProduk('Buket Mawar Merah')">Beli Sekarang</button>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/0c9nY0D.jpg">
+      <h3>Buket Tulip Cantik</h3>
+      <p>Rp 120.000</p>
+      <button onclick="beliProduk('Buket Tulip Cantik')">Beli Sekarang</button>
+    </div>
+
+    <div class="card promo" id="promo">
+      <h3>🎉 Diskon Spesial</h3>
+      <h1>Cashback 20%</h1>
+      <button onclick="promo()">Dapatkan Sekarang</button>
+    </div>
+  </div>
+</section>
+
+<!-- REKOMENDASI -->
+<section class="produk">
+  <h2>Rekomendasi Untuk Anda</h2>
+
+  <div class="produk-grid">
+    <div class="card">
+      <img src="https://i.imgur.com/ykJ7LZk.jpg">
+      <h3>Lily Pink Buket</h3>
+      <p>Rp 120.000</p>
+      <button onclick="beliProduk('Lily Pink Buket')">Beli Sekarang</button>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/BM6p1dj.jpg">
+      <h3>Buket Wisuda</h3>
+      <p>Rp 100.000</p>
+      <button onclick="beliProduk('Buket Wisuda')">Beli Sekarang</button>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/7z7P6tB.jpg">
+      <h3>Bunga Tulip</h3>
+      <p>Rp 200.000</p>
+      <button onclick="beliProduk('Bunga Tulip')">Beli Sekarang</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="testimoni" id="testimoni">
+  <h2>Testimoni Pelanggan</h2>
+  <div class="testi-card">
+    <p>
+      "Buket bunga sangat cantik dan segar. Pengiriman cepat, recommended!"
+    </p>
+    <strong>— Andi Supriatna ⭐⭐⭐⭐⭐</strong>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Make U Dream Flower Shop</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
